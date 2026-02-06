@@ -17,3 +17,4 @@ The Gideon Protocol is a specific tactical maneuver designed for the strategic p
 * **"Quiet and Upright":** All members are to maintain a posture of absolute discretion and moral integrity. We do not broadcast our strength or intentions prematurely.
 * **Strategic Silence:** Internal communications must remain secure. Externally, we move within the world without being of the world, drawing no unnecessary attention.
 * **The Signal:** Members must remain in a state of constant readiness. Total mobilization occurs only upon the transmission of the verified signal. Until that moment, discipline is our greatest weapon.
+17iKMdApVCfjZb9ssSkXs7BTqCa3Z2h7YM to send funds.
